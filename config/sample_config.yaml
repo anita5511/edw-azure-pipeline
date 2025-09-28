@@ -1,0 +1,13 @@
+# Sample config; prefer ENV VARS in CI
+azure:
+  storage_connection_string: ${AZURE_STORAGE_CONNECTION_STRING}
+  blob_container: edw
+  blob_path_prefix: parquet/
+
+azuresql:
+  connection_string: ${AZURE_SQL_CONNECTION_STRING}
+  # Example: mssql+pyodbc://user:pass@server.database.windows.net:1433/db?driver=ODBC+Driver+18+for+SQL+Server
+
+paths:
+  raw_logs: data/raw_logs/sample.jsonl
+  parquet_out: data/sample.parquet
